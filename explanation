@@ -1,0 +1,56 @@
+# Comment
+
+cat for showing the content stored
+:wq for saving and clear
+i for insering 
+a for apprend
+:q for not saving anywork
+
+#!/bin/bash - custom for script bashing 
+
+Pipping
+Send comand output to other commands
+use of grep, ls, -l
+signifies pipe '|'
+
+Positional Arguments
+Arguments are a specific position
+commands can take in arguments at a specific position, counting from 0ne (0 reserved for the shell) 
+
+ Output Redirection 
+- > sysmbol to write to a file 
+- >> to append a file 
+
+the wc by default shows the file name too
+the < stops it from showing the file name 
+
+feeding a string to a command involes 
+- cat <<< EOF 
+- wc -w <<< 'Hello there wordcount'
+
+Test Operators 
+- In bash we have a built in command called test, that will take in a couple of arguemnts and show if the expression is true or not!
+
+NOTE: Exit code 0 means that a command was executed without any issues !
+
+If/Elif/Else
+
+Case Statement 
+Better than if/elif/else when 
+- checking for miltiples values
+- is easier to read 
+Rather than the pipe function we see earlier, in Case statement .. It serves a different functions, it serves as a seperator for multiple functions!
+
+Arrays
+- In array lsit, this echo $MY_FIRST_LIST : shows only the first object, numbers, intergers
+while echo ${MY_FIRST_LIST[@]} this shows the whole list....
+
+- Arrays has index starting from 0 to whatever numbers added!
+
+For Loop
+- for item in ${MY_OTHER_LIST[@]}; do echo -n $item | wc -c; done
+
+Functions
+- 
+
+# Comment
